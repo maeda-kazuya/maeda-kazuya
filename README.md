@@ -4,7 +4,7 @@
 
 ### English
 
-I'm an independent developer building web, iOS and Android products, with a focus on shogi (Japanese chess) apps.
+**Portfolio:** web, iOS and Android products, mostly shogi (Japanese chess) apps.
 
 #### Web
 
@@ -35,7 +35,7 @@ I'm an independent developer building web, iOS and Android products, with a focu
 
 ### 日本語
 
-将棋アプリを中心に、Web・iOS・Android のプロダクトを個人で開発しています。
+**ポートフォリオ:** 将棋アプリを中心とした Web・iOS・Android のプロダクト
 
 #### Web
 
