@@ -2,7 +2,7 @@
 
 [日本語](#日本語)
 
-**Portfolio:** web, iOS and Android products, mostly shogi (Japanese chess) apps.
+**Portfolio:** web, iOS and Android products.
 
 #### Web
 
@@ -33,7 +33,7 @@
 
 ### 日本語
 
-**ポートフォリオ:** 将棋アプリを中心とした Web・iOS・Android のプロダクト
+**ポートフォリオ:** Web・iOS・Android のプロダクト
 
 #### Web
 
