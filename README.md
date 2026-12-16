@@ -20,7 +20,7 @@
 
 ### Tools and libraries
 
-- **[Chrome-macs](https://github.com/maeda-kazuya/chrome-macs)** — A Chrome extension that brings Emacs key bindings (kill ring, mark, incremental search and more) to the browser.
+- **[Chromemacs](https://github.com/maeda-kazuya/chromemacs)** — A Chrome extension for navigating the browser with Emacs key bindings, based on Vimium.
 - **[cp-library](https://github.com/maeda-kazuya/cp-library)** — A Python library for competitive programming.
 
 ---
@@ -47,5 +47,5 @@
 
 ### ツール・ライブラリ
 
-- **[Chrome-macs](https://github.com/maeda-kazuya/chrome-macs)** — Chrome で Emacs のキー操作（kill ring、マーク、インクリメンタルサーチなど）を使える拡張機能。
+- **[Chromemacs](https://github.com/maeda-kazuya/chromemacs)** — Emacs のキー操作でブラウザを操作できる Chrome 拡張機能（Vimium をもとに開発）。
 - **[cp-library](https://github.com/maeda-kazuya/cp-library)** — 競技プログラミング用の Python ライブラリ。
