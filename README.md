@@ -1,7 +1,7 @@
 ### Web
 
 - **[Free Shogi Board](https://web-shogiboard.vercel.app/)** — A shogi analysis board in the browser where pieces move freely. Share positions and move sequences as URLs; reads and writes KIF and SFEN.
-- **[Quotes](https://quotes-zeta-lake-58.vercel.app)** — Learn English through quotes by historical figures and famous people, with sourced originals, Japanese translations, and notes on vocabulary and grammar.
+- **[Learn English with Quotes](https://quotes-zeta-lake-58.vercel.app)** — Learn English through quotes by historical figures and famous people, with sourced originals, Japanese translations, and notes on vocabulary and grammar.
 - **[Manga Quotes](https://meigen-app-sepia.vercel.app)** — A database of memorable lines from manga and anime, searchable by title, character and tag.
 - **[Chess Learning](https://chess-one-drab.vercel.app)** — Learn chess tactics and strategy through lessons, puzzles, and games against the computer with explanations.
 - **[Manpuku Shokudo](https://maeda-kazuya.github.io/Nutrition-Game/)** — A restaurant simulation game for high school students learning cooking and nutrition: plan balanced meals for your customers.
@@ -13,7 +13,7 @@
 - **Shogi Surprise Openings** ([iOS](https://apps.apple.com/us/app/id1026307571) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.kisyu)) — A collection of unorthodox surprise openings.
 - **Shogi Tesuji** ([iOS](https://apps.apple.com/us/app/id1135410052) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.tesuji)) — A collection of tactical patterns (tesuji), such as ways to attack the king.
 - **Learn English with Manga Quotes** ([iOS](https://apps.apple.com/us/app/id1266546872) / [Android](https://play.google.com/store/apps/details?id=com.kiri.meigen3)) — Learn English through translated manga lines, with notes on words and grammar.
-- **Quotes** ([iOS](https://apps.apple.com/us/app/id1326598024) / [Android](https://play.google.com/store/apps/details?id=com.kiri.quotes2)) — The app version of Quotes.
+- **Learn English with Quotes** ([iOS](https://apps.apple.com/us/app/id1326598024) / [Android](https://play.google.com/store/apps/details?id=com.kiri.quotes2)) — The app version of the website.
 - **Free Chess Board** ([iOS](https://apps.apple.com/us/app/id1116473992)) — A chess board with free piece movement.
 - **Shigo Jiten α** ([iOS](https://apps.apple.com/us/app/id1575124394) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.shigopedia)) — A dictionary of Japanese words that have fallen out of use.
 - **Checker / Draughts** ([iOS](https://apps.apple.com/us/app/id1509632789)) — A simple checkers (draughts) game.
