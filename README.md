@@ -13,7 +13,7 @@
 - **Shogi Surprise Openings** ([iOS](https://apps.apple.com/us/app/id1026307571) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.kisyu)) — A collection of unorthodox surprise openings.
 - **Shogi Tesuji** ([iOS](https://apps.apple.com/us/app/id1135410052) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.tesuji)) — A collection of tactical patterns (tesuji), such as ways to attack the king.
 - **Learn English with Manga Quotes** ([iOS](https://apps.apple.com/us/app/id1266546872) / [Android](https://play.google.com/store/apps/details?id=com.kiri.meigen3)) — Learn English through translated manga lines, with notes on words and grammar.
-- **Quotes** ([iOS](https://apps.apple.com/us/app/id1326598024)) — The app version of Quotes.
+- **Quotes** ([iOS](https://apps.apple.com/us/app/id1326598024) / [Android](https://play.google.com/store/apps/details?id=com.kiri.quotes2)) — The app version of Quotes.
 - **Free Chess Board** ([iOS](https://apps.apple.com/us/app/id1116473992)) — A chess board with free piece movement.
 - **Shigo Jiten α** ([iOS](https://apps.apple.com/us/app/id1575124394) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.shigopedia)) — A dictionary of Japanese words that have fallen out of use.
 - **Checker / Draughts** ([iOS](https://apps.apple.com/us/app/id1509632789)) — A simple checkers (draughts) game.
@@ -40,7 +40,7 @@
 - **将棋の奇襲戦法**（[iOS](https://apps.apple.com/jp/app/id1026307571) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.kisyu)） — 定跡から外れた奇襲戦法をまとめたアプリ。
 - **将棋の手筋**（[iOS](https://apps.apple.com/jp/app/id1135410052) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.tesuji)） — 玉の寄せ方など、局面を有利に運ぶ手筋をまとめたアプリ。
 - **英語で学ぶ漫画の名言**（[iOS](https://apps.apple.com/jp/app/id1266546872) / [Android](https://play.google.com/store/apps/details?id=com.kiri.meigen3)） — 漫画のセリフや名言の英訳と、語句・文法のメモで英語を学べる。
-- **Quotes — 英語で学ぶ偉人の名言**（[iOS](https://apps.apple.com/jp/app/id1326598024)） — Web 版 Quotes のアプリ版。
+- **Quotes — 英語で学ぶ偉人の名言**（[iOS](https://apps.apple.com/jp/app/id1326598024) / [Android](https://play.google.com/store/apps/details?id=com.kiri.quotes2)） — Web 版 Quotes のアプリ版。
 - **自由チェス盤**（[iOS](https://apps.apple.com/jp/app/id1116473992)） — 駒を自由に動かせるチェス盤。
 - **死語辞典α**（[iOS](https://apps.apple.com/jp/app/id1575124394) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.shigopedia)） — 使われなくなった言葉を集めた辞典アプリ。
 - **Checker / Draughts**（[iOS](https://apps.apple.com/jp/app/id1509632789)） — シンプルなチェッカー（ドラフツ）の対戦アプリ。
