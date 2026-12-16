@@ -1,8 +1,6 @@
 ## Kazuya Maeda
 
-[English](#english) | [日本語](#日本語)
-
-### English
+[日本語](#日本語)
 
 **Portfolio:** web, iOS and Android products, mostly shogi (Japanese chess) apps.
 
