@@ -1,10 +1,4 @@
-## Kazuya Maeda
-
-[日本語](#日本語)
-
-**Portfolio:** web, iOS and Android products.
-
-#### Web
+### Web
 
 - **[Free Shogi Board](https://web-shogiboard.vercel.app/)** — A shogi analysis board in the browser where pieces move freely. Share positions and move sequences as URLs; reads and writes KIF and SFEN.
 - **[Quotes](https://quotes-zeta-lake-58.vercel.app)** — Learn English through quotes by historical figures and famous people, with sourced originals, Japanese translations, and notes on vocabulary and grammar.
@@ -12,7 +6,7 @@
 - **[Chess Learning](https://chess-one-drab.vercel.app)** — Learn chess tactics and strategy through lessons, puzzles, and games against the computer with explanations.
 - **[Manpuku Shokudo](https://maeda-kazuya.github.io/Nutrition-Game/)** — A restaurant simulation game for high school students learning cooking and nutrition: plan balanced meals for your customers.
 
-#### Mobile (iOS / Android)
+### Mobile (iOS / Android)
 
 - **Free Shogi Board** ([iOS](https://apps.apple.com/us/app/id789154891) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.freeshogiboard)) — A shogi board with free piece movement: play, edit positions, save and replay game records, and share them.
 - **Shogi Openings** ([iOS](https://apps.apple.com/us/app/id1003712460) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.shikenbisha)) — Study Static Rook and Ranging Rook opening lines on the board, organized by strategy.
@@ -24,18 +18,16 @@
 - **Shigo Jiten α** ([iOS](https://apps.apple.com/us/app/id1575124394)) — A dictionary of Japanese words that have fallen out of use.
 - **Checker / Draughts** ([iOS](https://apps.apple.com/us/app/id1509632789)) — A simple checkers (draughts) game.
 
-#### Tools and libraries
+### Tools and libraries
 
 - **[ChromeMacs](https://github.com/maeda-kazuya/chrome-macs)** — A Chrome extension that brings Emacs key bindings (kill ring, mark, incremental search and more) to the browser.
 - **[cp-library](https://github.com/maeda-kazuya/cp-library)** — A Python library for competitive programming.
 
 ---
 
-### 日本語
+## 日本語
 
-**ポートフォリオ:** Web・iOS・Android のプロダクト
-
-#### Web
+### Web
 
 - **[自由将棋盤](https://web-shogiboard.vercel.app/)** — ブラウザで駒を自由に動かせる将棋の検討盤。局面と手順を URL で共有でき、KIF・SFEN の読み書きにも対応。
 - **[Quotes — 英語で学ぶ偉人の名言](https://quotes-zeta-lake-58.vercel.app)** — 偉人や有名人の言葉を、出典つきの英語の原文と和訳・語彙・文法の解説で学べるサイト。
@@ -43,7 +35,7 @@
 - **[チェス学習](https://chess-one-drab.vercel.app)** — レッスン、パズル、コンピュータとの対局と解説で、チェスの戦術と戦略を学べるサービス。
 - **[まんぷく食堂](https://maeda-kazuya.github.io/Nutrition-Game/)** — 調理や栄養を学び始めた高校生向けの、献立を作ってお店を回すシミュレーションゲーム。
 
-#### モバイル（iOS / Android）
+### モバイル（iOS / Android）
 
 - **自由将棋盤**（[iOS](https://apps.apple.com/jp/app/id789154891) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.freeshogiboard)） — 駒を自由に動かせる将棋盤。対局・盤面の編集、棋譜の保存・再生、棋譜や局面図の共有。
 - **将棋の定跡**（[iOS](https://apps.apple.com/jp/app/id1003712460) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.shikenbisha)） — 居飛車・振り飛車の定跡を、戦型ごとに盤面で確認できる。
@@ -55,7 +47,7 @@
 - **死語辞典α**（[iOS](https://apps.apple.com/jp/app/id1575124394)） — 使われなくなった言葉を集めた辞典アプリ。
 - **Checker / Draughts**（[iOS](https://apps.apple.com/jp/app/id1509632789)） — シンプルなチェッカー（ドラフツ）の対戦アプリ。
 
-#### ツール・ライブラリ
+### ツール・ライブラリ
 
 - **[ChromeMacs](https://github.com/maeda-kazuya/chrome-macs)** — Chrome で Emacs のキー操作（kill ring、マーク、インクリメンタルサーチなど）を使える拡張機能。
 - **[cp-library](https://github.com/maeda-kazuya/cp-library)** — 競技プログラミング用の Python ライブラリ。
