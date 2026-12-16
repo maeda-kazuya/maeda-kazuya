@@ -15,7 +15,7 @@
 - **Learn English with Manga Quotes** ([iOS](https://apps.apple.com/us/app/id1266546872) / [Android](https://play.google.com/store/apps/details?id=com.kiri.meigen3)) — Learn English through translated manga lines, with notes on words and grammar.
 - **Quotes** ([iOS](https://apps.apple.com/us/app/id1326598024)) — The app version of Quotes.
 - **Free Chess Board** ([iOS](https://apps.apple.com/us/app/id1116473992)) — A chess board with free piece movement.
-- **Shigo Jiten α** ([iOS](https://apps.apple.com/us/app/id1575124394)) — A dictionary of Japanese words that have fallen out of use.
+- **Shigo Jiten α** ([iOS](https://apps.apple.com/us/app/id1575124394) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.shigopedia)) — A dictionary of Japanese words that have fallen out of use.
 - **Checker / Draughts** ([iOS](https://apps.apple.com/us/app/id1509632789)) — A simple checkers (draughts) game.
 
 ### Tools and libraries
@@ -42,7 +42,7 @@
 - **英語で学ぶ漫画の名言**（[iOS](https://apps.apple.com/jp/app/id1266546872) / [Android](https://play.google.com/store/apps/details?id=com.kiri.meigen3)） — 漫画のセリフや名言の英訳と、語句・文法のメモで英語を学べる。
 - **Quotes — 英語で学ぶ偉人の名言**（[iOS](https://apps.apple.com/jp/app/id1326598024)） — Web 版 Quotes のアプリ版。
 - **自由チェス盤**（[iOS](https://apps.apple.com/jp/app/id1116473992)） — 駒を自由に動かせるチェス盤。
-- **死語辞典α**（[iOS](https://apps.apple.com/jp/app/id1575124394)） — 使われなくなった言葉を集めた辞典アプリ。
+- **死語辞典α**（[iOS](https://apps.apple.com/jp/app/id1575124394) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.shigopedia)） — 使われなくなった言葉を集めた辞典アプリ。
 - **Checker / Draughts**（[iOS](https://apps.apple.com/jp/app/id1509632789)） — シンプルなチェッカー（ドラフツ）の対戦アプリ。
 
 ### ツール・ライブラリ
