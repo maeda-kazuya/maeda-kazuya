@@ -31,8 +31,6 @@
 - **[ChromeMacs](https://github.com/maeda-kazuya/chrome-macs)** — Chrome で Emacs のキー操作（kill ring、マーク、インクリメンタルサーチなど）を使える拡張機能。
 - **[cp-library](https://github.com/maeda-kazuya/cp-library)** — 競技プログラミング用の Python ライブラリ。
 
-設計と判断は自分で行い、最近の開発では実装の多くを AI コーディングエージェントの Claude Code と一緒に進めています。
-
 ---
 
 ### English
@@ -63,5 +61,3 @@ I'm an independent developer building web, iOS and Android products, with a focu
 
 - **[ChromeMacs](https://github.com/maeda-kazuya/chrome-macs)** — A Chrome extension that brings Emacs key bindings (kill ring, mark, incremental search and more) to the browser.
 - **[cp-library](https://github.com/maeda-kazuya/cp-library)** — A Python library for competitive programming.
-
-I make the design decisions myself, and in recent projects I build much of the implementation together with Claude Code, an AI coding agent.
