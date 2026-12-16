@@ -28,7 +28,7 @@
 ### Web
 
 - **[自由将棋盤](https://web-shogiboard.vercel.app/)** — ブラウザで駒を自由に動かせる将棋の検討盤。局面と手順を URL で共有でき、KIF・SFEN の読み書きにも対応。
-- **[Quotes — 英語で学ぶ偉人の名言](https://quotes-zeta-lake-58.vercel.app)** — 偉人や有名人の言葉を、出典つきの英語の原文と和訳・語彙・文法の解説で学べるサイト。
+- **[英語で学ぶ偉人の名言](https://quotes-zeta-lake-58.vercel.app)** — 偉人や有名人の言葉を、出典つきの英語の原文と和訳・語彙・文法の解説で学べるサイト。
 - **[漫画の名言](https://meigen-app-sepia.vercel.app)** — 漫画・アニメの名言を、作品・キャラクター・タグから探せるデータベース。
 - **[チェス学習](https://chess-one-drab.vercel.app)** — レッスン、パズル、コンピュータとの対局と解説で、チェスの戦術と戦略を学べるサービス。
 - **[まんぷく食堂](https://maeda-kazuya.github.io/Nutrition-Game/)** — 調理や栄養を学び始めた高校生向けの、献立を作ってお店を回すシミュレーションゲーム。
@@ -40,7 +40,7 @@
 - **将棋の奇襲戦法**（[iOS](https://apps.apple.com/jp/app/id1026307571) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.kisyu)） — 定跡から外れた奇襲戦法をまとめたアプリ。
 - **将棋の手筋**（[iOS](https://apps.apple.com/jp/app/id1135410052) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.tesuji)） — 玉の寄せ方など、局面を有利に運ぶ手筋をまとめたアプリ。
 - **英語で学ぶ漫画の名言**（[iOS](https://apps.apple.com/jp/app/id1266546872) / [Android](https://play.google.com/store/apps/details?id=com.kiri.meigen3)） — 漫画のセリフや名言の英訳と、語句・文法のメモで英語を学べる。
-- **Quotes — 英語で学ぶ偉人の名言**（[iOS](https://apps.apple.com/jp/app/id1326598024) / [Android](https://play.google.com/store/apps/details?id=com.kiri.quotes2)） — Web 版 Quotes のアプリ版。
+- **英語で学ぶ偉人の名言**（[iOS](https://apps.apple.com/jp/app/id1326598024) / [Android](https://play.google.com/store/apps/details?id=com.kiri.quotes2)） — Web 版のアプリ版。
 - **自由チェス盤**（[iOS](https://apps.apple.com/jp/app/id1116473992)） — 駒を自由に動かせるチェス盤。
 - **死語辞典α**（[iOS](https://apps.apple.com/jp/app/id1575124394) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.shigopedia)） — 使われなくなった言葉を集めた辞典アプリ。
 - **Checker / Draughts**（[iOS](https://apps.apple.com/jp/app/id1509632789)） — シンプルなチェッカー（ドラフツ）の対戦アプリ。
