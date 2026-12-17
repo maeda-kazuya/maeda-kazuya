@@ -1,10 +1,12 @@
 ### Web
 
 - <img src="icons/web-shogiboard.png" width="24" height="24" align="top"> **[Free Shogi Board](https://shogiboard.vercel.app/)** — A shogi analysis board in the browser where pieces move freely. Share positions and move sequences as URLs; reads and writes KIF and SFEN.
+- **[Free Go Board](https://web-go-board.vercel.app)** — A Go board in the browser where stones can be placed freely. Load, replay and share SGF game records.
 - <img src="icons/web-manga-quotes.svg" width="24" height="24" align="top"> **[Manga Quotes](https://meigen-app-sepia.vercel.app)** — A database of memorable lines from manga and anime, searchable by title, character and tag.
 - <img src="icons/web-quotes.png" width="24" height="24" align="top"> **[Learn English with Quotes](https://quotes-zeta-lake-58.vercel.app)** — Learn English through quotes by historical figures and famous people, with sourced originals, Japanese translations, and notes on vocabulary and grammar.
 - **[Chess Learning](https://chess-one-drab.vercel.app)** — Learn chess tactics and strategy through lessons, puzzles, and games against the computer with explanations.
 - **[Manpuku Shokudo](https://maeda-kazuya.github.io/Nutrition-Game/)** — A restaurant simulation game for high school students learning cooking and nutrition: plan balanced meals for your customers.
+- **[Reinv](https://maeda-kazuya.github.io/Reinv/)** — A turn-based simulation game for learning real estate investing: buy properties, take loans, run rentals, file taxes and sell, while watching cash flow, yield and risk.
 
 ### Mobile (iOS / Android)
 
@@ -32,10 +34,12 @@
 ### Web
 
 - <img src="icons/web-shogiboard.png" width="24" height="24" align="top"> **[自由将棋盤](https://shogiboard.vercel.app/)** — ブラウザで駒を自由に動かせる将棋の検討盤。局面と手順を URL で共有でき、KIF・SFEN の読み書きにも対応。
+- **[自由囲碁盤](https://web-go-board.vercel.app)** — ブラウザで石を自由に置ける碁盤。棋譜（SGF）の読み込み・再生・共有ができる。
 - <img src="icons/web-manga-quotes.svg" width="24" height="24" align="top"> **[漫画の名言](https://meigen-app-sepia.vercel.app)** — 漫画・アニメの名言を、作品・キャラクター・タグから探せるデータベース。
 - <img src="icons/web-quotes.png" width="24" height="24" align="top"> **[英語で学ぶ偉人の名言](https://quotes-zeta-lake-58.vercel.app)** — 偉人や有名人の言葉を、出典つきの英語の原文と和訳・語彙・文法の解説で学べるサイト。
 - **[チェス学習](https://chess-one-drab.vercel.app)** — レッスン、パズル、コンピュータとの対局と解説で、チェスの戦術と戦略を学べるサービス。
 - **[まんぷく食堂](https://maeda-kazuya.github.io/Nutrition-Game/)** — 調理や栄養を学び始めた高校生向けの、献立を作ってお店を回すシミュレーションゲーム。
+- **[Reinv](https://maeda-kazuya.github.io/Reinv/)** — 不動産投資の実務知識を、ターン制のシミュレーションゲームで体験的に学べる教材。物件購入・融資・賃貸運営・確定申告・売却までを、キャッシュフローや利回り、リスクを見ながら判断する。
 
 ### モバイル（iOS / Android）
 
