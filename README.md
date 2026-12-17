@@ -10,13 +10,17 @@
 
 - <img src="icons/shogiboard.jpg" width="24" height="24" align="top"> **Free Shogi Board** ([iOS](https://apps.apple.com/us/app/id789154891) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.freeshogiboard)) — A shogi board with free piece movement: play, edit positions, save and replay game records, and share them.
 - <img src="icons/openings.jpg" width="24" height="24" align="top"> **Shogi Openings** ([iOS](https://apps.apple.com/us/app/id1003712460) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.shikenbisha)) — Study Static Rook and Ranging Rook opening lines on the board, organized by strategy.
+- **Shogi Openings: Double Static Rook** ([iOS](https://apps.apple.com/us/app/id1000312446) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.bogin)) — Opening lines for games where both players keep a Static Rook, such as Yagura, Yokofudori and Kakugawari.
+- **Shogi Openings: Handicap Games** ([iOS](https://apps.apple.com/us/app/id1038435730) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.komaochi)) — Opening lines for handicap games, where the stronger player starts without some pieces.
 - <img src="icons/surprise.jpg" width="24" height="24" align="top"> **Shogi Surprise Openings** ([iOS](https://apps.apple.com/us/app/id1026307571) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.kisyu)) — A collection of unorthodox surprise openings.
 - <img src="icons/tesuji.jpg" width="24" height="24" align="top"> **Shogi Tesuji** ([iOS](https://apps.apple.com/us/app/id1135410052) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.tesuji)) — A collection of tactical patterns (tesuji), such as ways to attack the king.
 - <img src="icons/manga-quotes-app.jpg" width="24" height="24" align="top"> **Learn English with Manga Quotes** ([iOS](https://apps.apple.com/us/app/id1266546872) / [Android](https://play.google.com/store/apps/details?id=com.kiri.meigen3)) — Learn English through translated manga lines, with notes on words and grammar.
 - <img src="icons/quotes.jpg" width="24" height="24" align="top"> **Learn English with Quotes** ([iOS](https://apps.apple.com/us/app/id1326598024) / [Android](https://play.google.com/store/apps/details?id=com.kiri.quotes2)) — The app version of the website.
 - <img src="icons/chessboard.jpg" width="24" height="24" align="top"> **Free Chess Board** ([iOS](https://apps.apple.com/us/app/id1116473992)) — A chess board with free piece movement.
+- **Chess Learning** ([Android](https://play.google.com/store/apps/details?id=net.kifoo.chesslearning)) — Learn the rules, tactics, openings and endgames through lessons and puzzles, with move-by-move explanations after each game. Also available on the web.
 - <img src="icons/shigo.jpg" width="24" height="24" align="top"> **Shigo Jiten α** ([iOS](https://apps.apple.com/us/app/id1575124394) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.shigopedia)) — A dictionary of Japanese words that have fallen out of use.
 - <img src="icons/checker.jpg" width="24" height="24" align="top"> **Checker / Draughts** ([iOS](https://apps.apple.com/us/app/id1509632789)) — A simple checkers (draughts) game.
+- **Free Go Board** ([Android](https://play.google.com/store/apps/details?id=net.kifoo.goboard)) — A Go board where stones can be placed freely. Replay and edit SGF game records, and search professional games.
 
 ### Tools and libraries
 
@@ -37,13 +41,17 @@
 
 - <img src="icons/shogiboard.jpg" width="24" height="24" align="top"> **自由将棋盤**（[iOS](https://apps.apple.com/jp/app/id789154891) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.freeshogiboard)） — 駒を自由に動かせる将棋盤。対局・盤面の編集、棋譜の保存・再生、棋譜や局面図の共有。
 - <img src="icons/openings.jpg" width="24" height="24" align="top"> **将棋の定跡**（[iOS](https://apps.apple.com/jp/app/id1003712460) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.shikenbisha)） — 居飛車・振り飛車の定跡を、戦型ごとに盤面で確認できる。
+- **将棋の定跡 相居飛車**（[iOS](https://apps.apple.com/jp/app/id1000312446) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.bogin)） — 矢倉、急戦矢倉、横歩取り、角換わり、相掛かりなど、相居飛車の定跡をまとめたアプリ。
+- **将棋の定跡 駒落ち**（[iOS](https://apps.apple.com/jp/app/id1038435730) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.komaochi)） — 上位者が駒を落として指すハンデ戦、駒落ちの定跡をまとめたアプリ。
 - <img src="icons/surprise.jpg" width="24" height="24" align="top"> **将棋の奇襲戦法**（[iOS](https://apps.apple.com/jp/app/id1026307571) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.kisyu)） — 定跡から外れた奇襲戦法をまとめたアプリ。
 - <img src="icons/tesuji.jpg" width="24" height="24" align="top"> **将棋の手筋**（[iOS](https://apps.apple.com/jp/app/id1135410052) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.tesuji)） — 玉の寄せ方など、局面を有利に運ぶ手筋をまとめたアプリ。
 - <img src="icons/manga-quotes-app.jpg" width="24" height="24" align="top"> **英語で学ぶ漫画の名言**（[iOS](https://apps.apple.com/jp/app/id1266546872) / [Android](https://play.google.com/store/apps/details?id=com.kiri.meigen3)） — 漫画のセリフや名言の英訳と、語句・文法のメモで英語を学べる。
 - <img src="icons/quotes.jpg" width="24" height="24" align="top"> **英語で学ぶ偉人の名言**（[iOS](https://apps.apple.com/jp/app/id1326598024) / [Android](https://play.google.com/store/apps/details?id=com.kiri.quotes2)） — Web 版のアプリ版。
 - <img src="icons/chessboard.jpg" width="24" height="24" align="top"> **自由チェス盤**（[iOS](https://apps.apple.com/jp/app/id1116473992)） — 駒を自由に動かせるチェス盤。
+- **チェスの定跡**（[Android](https://play.google.com/store/apps/details?id=net.kifoo.chesslearning)） — ルール、タクティクス、定跡、終盤をレッスンとパズルで学べる。対局後は一手ずつ解説。Web 版もある。
 - <img src="icons/shigo.jpg" width="24" height="24" align="top"> **死語辞典α**（[iOS](https://apps.apple.com/jp/app/id1575124394) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.shigopedia)） — 使われなくなった言葉を集めた辞典アプリ。
 - <img src="icons/checker.jpg" width="24" height="24" align="top"> **Checker / Draughts**（[iOS](https://apps.apple.com/jp/app/id1509632789)） — シンプルなチェッカー（ドラフツ）の対戦アプリ。
+- **自由碁盤**（[Android](https://play.google.com/store/apps/details?id=net.kifoo.goboard)） — 自由に石を置ける碁盤。棋譜（SGF）の再生と編集、プロの棋譜の検索ができる。
 
 ### ツール・ライブラリ
 
