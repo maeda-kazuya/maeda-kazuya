@@ -24,7 +24,7 @@
 
 ### Tools and libraries
 
-- **[Chromemacs](https://github.com/maeda-kazuya/chromemacs)** — A Chrome extension for navigating the browser with Emacs key bindings, based on Vimium.
+- **[Chromemacs](https://chromewebstore.google.com/detail/chromemacs/kfdibhbheajeacnkkakomaliggbgndcf)** — A Chrome extension for navigating the browser with Emacs key bindings, based on Vimium.
 - **[cp-library](https://github.com/maeda-kazuya/cp-library)** — A Python library for competitive programming.
 
 ---
@@ -55,5 +55,5 @@
 
 ### ツール・ライブラリ
 
-- **[Chromemacs](https://github.com/maeda-kazuya/chromemacs)** — Emacs のキー操作でブラウザを操作できる Chrome 拡張機能（Vimium をもとに開発）。
+- **[Chromemacs](https://chromewebstore.google.com/detail/chromemacs/kfdibhbheajeacnkkakomaliggbgndcf)** — Emacs のキー操作でブラウザを操作できる Chrome 拡張機能（Vimium をもとに開発）。
 - **[cp-library](https://github.com/maeda-kazuya/cp-library)** — 競技プログラミング用の Python ライブラリ。
