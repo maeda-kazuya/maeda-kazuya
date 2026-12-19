@@ -2,11 +2,13 @@
 
 - <img src="icons/web-shogiboard.png" width="24" height="24" align="top"> **[Free Shogi Board](https://shogiboard.vercel.app/)** — A shogi analysis board in the browser where pieces move freely. Share positions and move sequences as URLs; reads and writes KIF and SFEN.
 - **[Free Go Board](https://web-go-board.vercel.app)** — A Go board in the browser where stones can be placed freely. Load, replay and share SGF game records.
-- <img src="icons/web-manga-quotes.svg" width="24" height="24" align="top"> **[Manga Quotes](https://meigen-app-sepia.vercel.app)** — A database of memorable lines from manga and anime, searchable by title, character and tag.
+- **[Anime and Manga Quotes](https://meigen-gold.vercel.app/)** — Browse quotes by series, see the most popular lines, or discover the quote of the day.
+- <img src="icons/web-manga-quotes.svg" width="24" height="24" align="top"> **[Learn English with Manga Quotes](https://meigen-app-sepia.vercel.app)** — Listen to English translations of manga and anime dialogue, study grammar notes, and save words for review.
 - <img src="icons/web-quotes.png" width="24" height="24" align="top"> **[Learn English with Quotes](https://quotes-zeta-lake-58.vercel.app)** — Learn English through quotes by historical figures and famous people, with sourced originals, Japanese translations, and notes on vocabulary and grammar.
 - **[Chess Learning](https://chess-one-drab.vercel.app)** — Learn chess tactics and strategy through lessons, puzzles, and games against the computer with explanations.
 - **[Manpuku Shokudo](https://maeda-kazuya.github.io/Nutrition-Game/)** — A restaurant simulation game for high school students learning cooking and nutrition: plan balanced meals for your customers.
 - **[Reinv](https://maeda-kazuya.github.io/Reinv/)** — A turn-based simulation game for learning real estate investing: buy properties, take loans, run rentals, file taxes and sell, while watching cash flow, yield and risk.
+- **[Four Pillars Calendar](https://maeda-kazuya.github.io/FPD/)** — Generate a Four Pillars chart from your birth date and explore daily fortunes and compatibility.
 
 ### Mobile (iOS / Android)
 
@@ -19,10 +21,11 @@
 - <img src="icons/manga-quotes-app.jpg" width="24" height="24" align="top"> **Learn English with Manga Quotes** ([iOS](https://apps.apple.com/us/app/id1266546872) / [Android](https://play.google.com/store/apps/details?id=com.kiri.meigen3)) — Learn English through translated manga lines, with notes on words and grammar.
 - <img src="icons/quotes.jpg" width="24" height="24" align="top"> **Learn English with Quotes** ([iOS](https://apps.apple.com/us/app/id1326598024) / [Android](https://play.google.com/store/apps/details?id=com.kiri.quotes2)) — The app version of the website.
 - <img src="icons/chessboard.jpg" width="24" height="24" align="top"> **Free Chess Board** ([iOS](https://apps.apple.com/us/app/id1116473992)) — A chess board with free piece movement.
-- **Chess Learning** ([Android](https://play.google.com/store/apps/details?id=net.kifoo.chesslearning)) — Learn the rules, tactics, openings and endgames through lessons and puzzles, with move-by-move explanations after each game. Also available on the web.
+- **Chess Learning** ([iOS](https://apps.apple.com/us/app/id6844340340) / [Android](https://play.google.com/store/apps/details?id=net.kifoo.chesslearning)) — Learn the rules, tactics, openings and endgames through lessons and puzzles, with move-by-move explanations after each game. Also available on the web.
 - <img src="icons/shigo.jpg" width="24" height="24" align="top"> **Shigo Jiten α** ([iOS](https://apps.apple.com/us/app/id1575124394) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.shigopedia)) — A dictionary of Japanese words that have fallen out of use.
 - <img src="icons/checker.jpg" width="24" height="24" align="top"> **Checker / Draughts** ([iOS](https://apps.apple.com/us/app/id1509632789)) — A simple checkers (draughts) game.
-- **Free Go Board** ([Android](https://play.google.com/store/apps/details?id=net.kifoo.goboard)) — A Go board where stones can be placed freely. Replay and edit SGF game records, and search professional games.
+- **Free Go Board** ([iOS](https://apps.apple.com/us/app/id6848420765) / [Android](https://play.google.com/store/apps/details?id=net.kifoo.goboard)) — A Go board where stones can be placed freely. Replay and edit SGF game records, and search professional games.
+- **Anime Pilgrimage** ([iOS](https://apps.apple.com/us/app/id6848676938) / [Android](https://play.google.com/store/apps/details?id=com.kiri.pilgrimage)) — Find real places featured in manga and anime by title or on a map, and keep track of your visits.
 
 ### Tools and libraries
 
@@ -35,11 +38,13 @@
 
 - <img src="icons/web-shogiboard.png" width="24" height="24" align="top"> **[自由将棋盤](https://shogiboard.vercel.app/)** — ブラウザで駒を自由に動かせる将棋の検討盤。局面と手順を URL で共有でき、KIF・SFEN の読み書きにも対応。
 - **[自由囲碁盤](https://web-go-board.vercel.app)** — ブラウザで石を自由に置ける碁盤。棋譜（SGF）の読み込み・再生・共有ができる。
-- <img src="icons/web-manga-quotes.svg" width="24" height="24" align="top"> **[漫画の名言](https://meigen-app-sepia.vercel.app)** — 漫画・アニメの名言を、作品・キャラクター・タグから探せるデータベース。
+- **[アニメ・漫画名言集](https://meigen-gold.vercel.app/)** — アニメや漫画の名言を作品別に探せる。人気ランキングや日替わりの名言も楽しめる。
+- <img src="icons/web-manga-quotes.svg" width="24" height="24" align="top"> **[英語で学ぶ漫画の名言](https://meigen-app-sepia.vercel.app)** — 漫画やアニメのセリフの英訳を音声で聞き、語句や文法の解説を読んで、覚えたい表現を単語帳に保存できる。
 - <img src="icons/web-quotes.png" width="24" height="24" align="top"> **[英語で学ぶ偉人の名言](https://quotes-zeta-lake-58.vercel.app)** — 偉人や有名人の言葉を、出典つきの英語の原文と和訳・語彙・文法の解説で学べるサイト。
 - **[チェス学習](https://chess-one-drab.vercel.app)** — レッスン、パズル、コンピュータとの対局と解説で、チェスの戦術と戦略を学べるサービス。
 - **[まんぷく食堂](https://maeda-kazuya.github.io/Nutrition-Game/)** — 調理や栄養を学び始めた高校生向けの、献立を作ってお店を回すシミュレーションゲーム。
 - **[Reinv](https://maeda-kazuya.github.io/Reinv/)** — 不動産投資の実務知識を、ターン制のシミュレーションゲームで体験的に学べる教材。物件購入・融資・賃貸運営・確定申告・売却までを、キャッシュフローや利回り、リスクを見ながら判断する。
+- **[四柱暦](https://maeda-kazuya.github.io/FPD/)** — 生年月日から四柱推命の命式を計算し、今日の運勢や相性を占える。
 
 ### モバイル（iOS / Android）
 
@@ -52,10 +57,11 @@
 - <img src="icons/manga-quotes-app.jpg" width="24" height="24" align="top"> **英語で学ぶ漫画の名言**（[iOS](https://apps.apple.com/jp/app/id1266546872) / [Android](https://play.google.com/store/apps/details?id=com.kiri.meigen3)） — 漫画のセリフや名言の英訳と、語句・文法のメモで英語を学べる。
 - <img src="icons/quotes.jpg" width="24" height="24" align="top"> **英語で学ぶ偉人の名言**（[iOS](https://apps.apple.com/jp/app/id1326598024) / [Android](https://play.google.com/store/apps/details?id=com.kiri.quotes2)） — Web 版のアプリ版。
 - <img src="icons/chessboard.jpg" width="24" height="24" align="top"> **自由チェス盤**（[iOS](https://apps.apple.com/jp/app/id1116473992)） — 駒を自由に動かせるチェス盤。
-- **チェスの定跡**（[Android](https://play.google.com/store/apps/details?id=net.kifoo.chesslearning)） — ルール、タクティクス、定跡、終盤をレッスンとパズルで学べる。対局後は一手ずつ解説。Web 版もある。
+- **チェスの定跡**（[iOS](https://apps.apple.com/jp/app/id6844340340) / [Android](https://play.google.com/store/apps/details?id=net.kifoo.chesslearning)） — ルール、タクティクス、定跡、終盤をレッスンとパズルで学べる。対局後は一手ずつ解説。Web 版もある。
 - <img src="icons/shigo.jpg" width="24" height="24" align="top"> **死語辞典α**（[iOS](https://apps.apple.com/jp/app/id1575124394) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.shigopedia)） — 使われなくなった言葉を集めた辞典アプリ。
 - <img src="icons/checker.jpg" width="24" height="24" align="top"> **Checker / Draughts**（[iOS](https://apps.apple.com/jp/app/id1509632789)） — シンプルなチェッカー（ドラフツ）の対戦アプリ。
-- **自由碁盤**（[Android](https://play.google.com/store/apps/details?id=net.kifoo.goboard)） — 自由に石を置ける碁盤。棋譜（SGF）の再生と編集、プロの棋譜の検索ができる。
+- **自由碁盤**（[iOS](https://apps.apple.com/jp/app/id6848420765) / [Android](https://play.google.com/store/apps/details?id=net.kifoo.goboard)） — 自由に石を置ける碁盤。棋譜（SGF）の再生と編集、プロの棋譜の検索ができる。
+- **アニメ聖地巡礼**（[iOS](https://apps.apple.com/jp/app/id6848676938) / [Android](https://play.google.com/store/apps/details?id=com.kiri.pilgrimage)） — 漫画やアニメの舞台を作品名や地図から探し、訪れた場所を記録できる。
 
 ### ツール・ライブラリ
 
