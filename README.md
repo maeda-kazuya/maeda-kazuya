@@ -8,7 +8,6 @@
 - **[Chess Learning](https://chess-one-drab.vercel.app)** — Learn chess tactics and strategy through lessons, puzzles, and games against the computer with explanations.
 - **[Manpuku Shokudo](https://maeda-kazuya.github.io/Nutrition-Game/)** — A restaurant simulation game for high school students learning cooking and nutrition: plan balanced meals for your customers.
 - **[Reinv](https://maeda-kazuya.github.io/Reinv/)** — A turn-based simulation game for learning real estate investing: buy properties, take loans, run rentals, file taxes and sell, while watching cash flow, yield and risk.
-- **[Four Pillars Calendar](https://maeda-kazuya.github.io/FPD/)** — Generate a Four Pillars chart from your birth date and explore daily fortunes and compatibility.
 
 ### Mobile (iOS / Android)
 
@@ -44,7 +43,6 @@
 - **[チェス学習](https://chess-one-drab.vercel.app)** — レッスン、パズル、コンピュータとの対局と解説で、チェスの戦術と戦略を学べるサービス。
 - **[まんぷく食堂](https://maeda-kazuya.github.io/Nutrition-Game/)** — 調理や栄養を学び始めた高校生向けの、献立を作ってお店を回すシミュレーションゲーム。
 - **[Reinv](https://maeda-kazuya.github.io/Reinv/)** — 不動産投資の実務知識を、ターン制のシミュレーションゲームで体験的に学べる教材。物件購入・融資・賃貸運営・確定申告・売却までを、キャッシュフローや利回り、リスクを見ながら判断する。
-- **[四柱暦](https://maeda-kazuya.github.io/FPD/)** — 生年月日から四柱推命の命式を計算し、今日の運勢や相性を占える。
 
 ### モバイル（iOS / Android）
 
