@@ -56,7 +56,7 @@
 - <img src="icons/chess-learning.jpg" width="24" height="24" align="top"> **チェスの定跡**（[iOS](https://apps.apple.com/jp/app/id6844340340) / [Android](https://play.google.com/store/apps/details?id=net.kifoo.chesslearning)） — ルール、タクティクス、定跡、終盤をレッスンとパズルで学べる。対局後は一手ずつ解説。Web 版もある。
 - <img src="icons/shigo.jpg" width="24" height="24" align="top"> **死語辞典α**（[iOS](https://apps.apple.com/jp/app/id1575124394) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.shigopedia)） — 使われなくなった言葉を集めた辞典アプリ。
 - <img src="icons/checker.jpg" width="24" height="24" align="top"> **Checker / Draughts**（[iOS](https://apps.apple.com/jp/app/id1509632789)） — シンプルなチェッカー（ドラフツ）の対戦アプリ。
-- <img src="icons/go-board.jpg" width="24" height="24" align="top"> **自由碁盤**（[iOS](https://apps.apple.com/jp/app/id6848420765) / [Android](https://play.google.com/store/apps/details?id=net.kifoo.goboard)） — 自由に石を置ける碁盤。棋譜（SGF）の再生と編集、プロの棋譜の検索ができる。
+- <img src="icons/go-board.jpg" width="24" height="24" align="top"> **自由囲碁盤**（[iOS](https://apps.apple.com/jp/app/id6848420765) / [Android](https://play.google.com/store/apps/details?id=net.kifoo.goboard)） — 自由に石を置ける碁盤。棋譜（SGF）の再生と編集、プロの棋譜の検索ができる。
 - <img src="icons/pilgrimage.jpg" width="24" height="24" align="top"> **アニメ聖地巡礼**（[iOS](https://apps.apple.com/jp/app/id6848676938) / [Android](https://play.google.com/store/apps/details?id=com.kiri.pilgrimage)） — 漫画やアニメの舞台を作品名や地図から探し、訪れた場所を記録できる。
 
 ### ツール・ライブラリ
