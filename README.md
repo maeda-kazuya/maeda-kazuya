@@ -7,7 +7,7 @@
 - **[Chess Learning](https://chess-one-drab.vercel.app)** — Learn chess tactics and strategy through lessons, puzzles, and games against the computer with explanations.
 - **[Manpuku Shokudo](https://maeda-kazuya.github.io/Nutrition-Game/)** — A restaurant simulation game for high school students learning cooking and nutrition: plan balanced meals for your customers.
 - **[Reinv](https://maeda-kazuya.github.io/Reinv/)** — A turn-based simulation game for learning real estate investing: buy properties, take loans, run rentals, file taxes and sell, while watching cash flow, yield and risk.
-- <img src="icons/web-moshimo-lab.svg" width="24" height="24" align="top"> **[What-If Lab](https://moshimo-lab.vercel.app)** — Explore science experiments and thought experiments, from high school to university level, by changing the conditions in interactive simulations.
+- <img src="icons/web-moshimo-lab.svg" width="24" height="24" align="top"> **[Science Room](https://moshimo-lab.vercel.app)** — Explore science experiments and thought experiments, from high school to university level, by changing the conditions in interactive simulations.
 
 ### Mobile (iOS / Android)
 
@@ -26,7 +26,7 @@
 - <img src="icons/go-board.jpg" width="24" height="24" align="top"> **Free Go Board** ([iOS](https://apps.apple.com/us/app/id6848420765) / [Android](https://play.google.com/store/apps/details?id=net.kifoo.goboard)) — A Go board where stones can be placed freely. Replay and edit SGF game records, and search professional games.
 - <img src="icons/pilgrimage.jpg" width="24" height="24" align="top"> **Anime Pilgrimage** ([iOS](https://apps.apple.com/us/app/id6848676938) / [Android](https://play.google.com/store/apps/details?id=com.kiri.pilgrimage)) — Find real places featured in manga and anime by title or on a map, and keep track of your visits.
 - <img src="icons/touge.jpg" width="24" height="24" align="top"> **Japanese Mountain Passes** ([iOS](https://apps.apple.com/jp/app/id980935530)) — Find mountain passes across Japan on a map or by prefecture, and record the ones you have crossed.
-- <img src="icons/science-room.jpg" width="24" height="24" align="top"> **Science Room** ([Android](https://play.google.com/store/apps/details?id=com.kifoo.ishidaryu)) — The app version of What-If Lab: run experiments and keep them in a notebook on your device.
+- <img src="icons/science-room.jpg" width="24" height="24" align="top"> **Science Room** ([Android](https://play.google.com/store/apps/details?id=com.kifoo.ishidaryu)) — The app version of the website: run experiments and keep them in a notebook on your device.
 
 ### Tools and libraries
 
@@ -44,7 +44,7 @@
 - **[チェス学習](https://chess-one-drab.vercel.app)** — レッスン、パズル、コンピュータとの対局と解説で、チェスの戦術と戦略を学べるサービス。
 - **[まんぷく食堂](https://maeda-kazuya.github.io/Nutrition-Game/)** — 調理や栄養を学び始めた高校生向けの、献立を作ってお店を回すシミュレーションゲーム。
 - **[Reinv](https://maeda-kazuya.github.io/Reinv/)** — 不動産投資の実務知識を、ターン制のシミュレーションゲームで体験的に学べる教材。物件購入・融資・賃貸運営・確定申告・売却までを、キャッシュフローや利回り、リスクを見ながら判断する。
-- <img src="icons/web-moshimo-lab.svg" width="24" height="24" align="top"> **[もしも実験室](https://moshimo-lab.vercel.app)** — 高校から大学の学びをつなぐ科学実験・思考実験を、条件を変えながらシミュレーションで体験できるサイト。
+- <img src="icons/web-moshimo-lab.svg" width="24" height="24" align="top"> **[科学の小部屋](https://moshimo-lab.vercel.app)** — 高校から大学の学びをつなぐ科学実験・思考実験を、条件を変えながらシミュレーションで体験できるサイト。
 
 ### モバイル（iOS / Android）
 
@@ -63,7 +63,7 @@
 - <img src="icons/go-board.jpg" width="24" height="24" align="top"> **自由囲碁盤**（[iOS](https://apps.apple.com/jp/app/id6848420765) / [Android](https://play.google.com/store/apps/details?id=net.kifoo.goboard)） — 自由に石を置ける碁盤。棋譜（SGF）の再生と編集、プロの棋譜の検索ができる。
 - <img src="icons/pilgrimage.jpg" width="24" height="24" align="top"> **アニメ聖地巡礼**（[iOS](https://apps.apple.com/jp/app/id6848676938) / [Android](https://play.google.com/store/apps/details?id=com.kiri.pilgrimage)） — 漫画やアニメの舞台を作品名や地図から探し、訪れた場所を記録できる。
 - <img src="icons/touge.jpg" width="24" height="24" align="top"> **日本の峠**（[iOS](https://apps.apple.com/jp/app/id980935530)） — 日本全国の峠を地図や都道府県から探し、越えた峠を記録できる。
-- <img src="icons/science-room.jpg" width="24" height="24" align="top"> **科学の小部屋**（[Android](https://play.google.com/store/apps/details?id=com.kifoo.ishidaryu)） — もしも実験室のアプリ版。実験を端末内のノートに残せる。
+- <img src="icons/science-room.jpg" width="24" height="24" align="top"> **科学の小部屋**（[Android](https://play.google.com/store/apps/details?id=com.kifoo.ishidaryu)） — Web 版のアプリ版。実験を端末内のノートに残せる。
 
 ### ツール・ライブラリ
 
