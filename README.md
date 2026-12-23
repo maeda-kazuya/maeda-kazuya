@@ -7,6 +7,7 @@
 - **[Chess Learning](https://chess-one-drab.vercel.app)** — Learn chess tactics and strategy through lessons, puzzles, and games against the computer with explanations.
 - **[Manpuku Shokudo](https://maeda-kazuya.github.io/Nutrition-Game/)** — A restaurant simulation game for high school students learning cooking and nutrition: plan balanced meals for your customers.
 - **[Reinv](https://maeda-kazuya.github.io/Reinv/)** — A turn-based simulation game for learning real estate investing: buy properties, take loans, run rentals, file taxes and sell, while watching cash flow, yield and risk.
+- <img src="icons/web-moshimo-lab.svg" width="24" height="24" align="top"> **[What-If Lab](https://moshimo-lab.vercel.app)** — Explore science experiments and thought experiments, from high school to university level, by changing the conditions in interactive simulations.
 
 ### Mobile (iOS / Android)
 
@@ -18,12 +19,14 @@
 - <img src="icons/tesuji.jpg" width="24" height="24" align="top"> **Shogi Tesuji** ([iOS](https://apps.apple.com/us/app/id1135410052) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.tesuji)) — A collection of tactical patterns (tesuji), such as ways to attack the king.
 - <img src="icons/manga-quotes-app.jpg" width="24" height="24" align="top"> **Learn English with Manga Quotes** ([iOS](https://apps.apple.com/us/app/id1266546872) / [Android](https://play.google.com/store/apps/details?id=com.kiri.meigen3)) — Learn English through translated manga lines, with notes on words and grammar.
 - <img src="icons/quotes.jpg" width="24" height="24" align="top"> **Learn English with Quotes** ([iOS](https://apps.apple.com/us/app/id1326598024) / [Android](https://play.google.com/store/apps/details?id=com.kiri.quotes2)) — The app version of the website.
-- <img src="icons/chessboard.jpg" width="24" height="24" align="top"> **Free Chess Board** ([iOS](https://apps.apple.com/us/app/id1116473992)) — A chess board with free piece movement.
+- <img src="icons/chessboard.jpg" width="24" height="24" align="top"> **Free Chess Board** ([iOS](https://apps.apple.com/us/app/id1116473992) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.chessboard)) — A chess board with free piece movement.
 - <img src="icons/chess-learning.jpg" width="24" height="24" align="top"> **Chess Learning** ([iOS](https://apps.apple.com/us/app/id6844340340) / [Android](https://play.google.com/store/apps/details?id=net.kifoo.chesslearning)) — Learn the rules, tactics, openings and endgames through lessons and puzzles, with move-by-move explanations after each game. Also available on the web.
 - <img src="icons/shigo.jpg" width="24" height="24" align="top"> **Shigo Jiten α** ([iOS](https://apps.apple.com/us/app/id1575124394) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.shigopedia)) — A dictionary of Japanese words that have fallen out of use.
 - <img src="icons/checker.jpg" width="24" height="24" align="top"> **Checker / Draughts** ([iOS](https://apps.apple.com/us/app/id1509632789)) — A simple checkers (draughts) game.
 - <img src="icons/go-board.jpg" width="24" height="24" align="top"> **Free Go Board** ([iOS](https://apps.apple.com/us/app/id6848420765) / [Android](https://play.google.com/store/apps/details?id=net.kifoo.goboard)) — A Go board where stones can be placed freely. Replay and edit SGF game records, and search professional games.
 - <img src="icons/pilgrimage.jpg" width="24" height="24" align="top"> **Anime Pilgrimage** ([iOS](https://apps.apple.com/us/app/id6848676938) / [Android](https://play.google.com/store/apps/details?id=com.kiri.pilgrimage)) — Find real places featured in manga and anime by title or on a map, and keep track of your visits.
+- <img src="icons/touge.jpg" width="24" height="24" align="top"> **Japanese Mountain Passes** ([iOS](https://apps.apple.com/us/app/id980935530)) — Find mountain passes across Japan on a map or by prefecture, and record the ones you have crossed.
+- <img src="icons/science-room.jpg" width="24" height="24" align="top"> **Science Room** ([Android](https://play.google.com/store/apps/details?id=com.kifoo.ishidaryu)) — The app version of What-If Lab: run experiments and keep them in a notebook on your device.
 
 ### Tools and libraries
 
@@ -41,6 +44,7 @@
 - **[チェス学習](https://chess-one-drab.vercel.app)** — レッスン、パズル、コンピュータとの対局と解説で、チェスの戦術と戦略を学べるサービス。
 - **[まんぷく食堂](https://maeda-kazuya.github.io/Nutrition-Game/)** — 調理や栄養を学び始めた高校生向けの、献立を作ってお店を回すシミュレーションゲーム。
 - **[Reinv](https://maeda-kazuya.github.io/Reinv/)** — 不動産投資の実務知識を、ターン制のシミュレーションゲームで体験的に学べる教材。物件購入・融資・賃貸運営・確定申告・売却までを、キャッシュフローや利回り、リスクを見ながら判断する。
+- <img src="icons/web-moshimo-lab.svg" width="24" height="24" align="top"> **[もしも実験室](https://moshimo-lab.vercel.app)** — 高校から大学の学びをつなぐ科学実験・思考実験を、条件を変えながらシミュレーションで体験できるサイト。
 
 ### モバイル（iOS / Android）
 
@@ -52,12 +56,14 @@
 - <img src="icons/tesuji.jpg" width="24" height="24" align="top"> **将棋の手筋**（[iOS](https://apps.apple.com/jp/app/id1135410052) / [Android](https://play.google.com/store/apps/details?id=com.kifoo.tesuji)） — 玉の寄せ方など、局面を有利に運ぶ手筋をまとめたアプリ。
 - <img src="icons/manga-quotes-app.jpg" width="24" height="24" align="top"> **英語で学ぶ漫画の名言**（[iOS](https://apps.apple.com/jp/app/id1266546872) / [Android](https://play.google.com/store/apps/details?id=com.kiri.meigen3)） — 漫画のセリフや名言の英訳と、語句・文法のメモで英語を学べる。
 - <img src="icons/quotes.jpg" width="24" height="24" align="top"> **英語で学ぶ偉人の名言**（[iOS](https://apps.apple.com/jp/app/id1326598024) / [Android](https://play.google.com/store/apps/details?id=com.kiri.quotes2)） — Web 版のアプリ版。
-- <img src="icons/chessboard.jpg" width="24" height="24" align="top"> **自由チェス盤**（[iOS](https://apps.apple.com/jp/app/id1116473992)） — 駒を自由に動かせるチェス盤。
+- <img src="icons/chessboard.jpg" width="24" height="24" align="top"> **自由チェス盤**（[iOS](https://apps.apple.com/jp/app/id1116473992) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.chessboard)） — 駒を自由に動かせるチェス盤。
 - <img src="icons/chess-learning.jpg" width="24" height="24" align="top"> **チェスの定跡**（[iOS](https://apps.apple.com/jp/app/id6844340340) / [Android](https://play.google.com/store/apps/details?id=net.kifoo.chesslearning)） — ルール、タクティクス、定跡、終盤をレッスンとパズルで学べる。対局後は一手ずつ解説。Web 版もある。
 - <img src="icons/shigo.jpg" width="24" height="24" align="top"> **死語辞典α**（[iOS](https://apps.apple.com/jp/app/id1575124394) / [Android](https://play.google.com/store/apps/details?id=dev.kifoo.shigopedia)） — 使われなくなった言葉を集めた辞典アプリ。
 - <img src="icons/checker.jpg" width="24" height="24" align="top"> **Checker / Draughts**（[iOS](https://apps.apple.com/jp/app/id1509632789)） — シンプルなチェッカー（ドラフツ）の対戦アプリ。
 - <img src="icons/go-board.jpg" width="24" height="24" align="top"> **自由囲碁盤**（[iOS](https://apps.apple.com/jp/app/id6848420765) / [Android](https://play.google.com/store/apps/details?id=net.kifoo.goboard)） — 自由に石を置ける碁盤。棋譜（SGF）の再生と編集、プロの棋譜の検索ができる。
 - <img src="icons/pilgrimage.jpg" width="24" height="24" align="top"> **アニメ聖地巡礼**（[iOS](https://apps.apple.com/jp/app/id6848676938) / [Android](https://play.google.com/store/apps/details?id=com.kiri.pilgrimage)） — 漫画やアニメの舞台を作品名や地図から探し、訪れた場所を記録できる。
+- <img src="icons/touge.jpg" width="24" height="24" align="top"> **日本の峠**（[iOS](https://apps.apple.com/jp/app/id980935530)） — 日本全国の峠を地図や都道府県から探し、越えた峠を記録できる。
+- <img src="icons/science-room.jpg" width="24" height="24" align="top"> **科学の小部屋**（[Android](https://play.google.com/store/apps/details?id=com.kifoo.ishidaryu)） — もしも実験室のアプリ版。実験を端末内のノートに残せる。
 
 ### ツール・ライブラリ
 
