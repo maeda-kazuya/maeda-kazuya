@@ -25,7 +25,7 @@
 - <img src="icons/checker.jpg" width="24" height="24" align="top"> **Checker / Draughts** ([iOS](https://apps.apple.com/us/app/id1509632789)) — A simple checkers (draughts) game.
 - <img src="icons/go-board.jpg" width="24" height="24" align="top"> **Free Go Board** ([iOS](https://apps.apple.com/us/app/id6848420765) / [Android](https://play.google.com/store/apps/details?id=net.kifoo.goboard)) — A Go board where stones can be placed freely. Replay and edit SGF game records, and search professional games.
 - <img src="icons/pilgrimage.jpg" width="24" height="24" align="top"> **Anime Pilgrimage** ([iOS](https://apps.apple.com/us/app/id6848676938) / [Android](https://play.google.com/store/apps/details?id=com.kiri.pilgrimage)) — Find real places featured in manga and anime by title or on a map, and keep track of your visits.
-- <img src="icons/touge.jpg" width="24" height="24" align="top"> **Japanese Mountain Passes** ([iOS](https://apps.apple.com/us/app/id980935530)) — Find mountain passes across Japan on a map or by prefecture, and record the ones you have crossed.
+- <img src="icons/touge.jpg" width="24" height="24" align="top"> **Japanese Mountain Passes** ([iOS](https://apps.apple.com/jp/app/id980935530)) — Find mountain passes across Japan on a map or by prefecture, and record the ones you have crossed.
 - <img src="icons/science-room.jpg" width="24" height="24" align="top"> **Science Room** ([Android](https://play.google.com/store/apps/details?id=com.kifoo.ishidaryu)) — The app version of What-If Lab: run experiments and keep them in a notebook on your device.
 
 ### Tools and libraries
