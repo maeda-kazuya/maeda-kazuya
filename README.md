@@ -49,10 +49,8 @@
 - <img src="icons/web-quotes.png" width="24" height="24" align="top"> **[英語で学ぶ偉人の名言](https://quotestudy.vercel.app)** — 偉人や有名人の言葉を、出典つきの英語の原文と和訳・語彙・文法の解説で学べるサイト。
 - **[英語で学ぶ映画の名言](https://filmquotes.vercel.app/ja)** — 古今東西の映画の名言を、出典つきの原文と日本語訳・語彙と文法の解説で紹介するサイト。
 - **[チェス学習](https://tactics-chess.vercel.app)** — レッスン、パズル、コンピュータとの対局と解説で、チェスの戦術と戦略を学べるサービス。
-- **[まんぷく食堂](https://maeda-kazuya.github.io/Nutrition-Game/)** — 調理や栄養を学び始めた高校生向けの、献立を作ってお店を回すシミュレーションゲーム。
 - **[Reinv](https://maeda-kazuya.github.io/Reinv/)** — 不動産投資の実務知識を、ターン制のシミュレーションゲームで体験的に学べる教材。物件購入・融資・賃貸運営・確定申告・売却までを、キャッシュフローや利回り、リスクを見ながら判断する。
 - <img src="icons/web-moshimo-lab.svg" width="24" height="24" align="top"> **[科学の小部屋](https://moshimo-lab.vercel.app)** — 高校から大学の学びをつなぐ科学実験・思考実験を、条件を変えながらシミュレーションで体験できるサイト。
-- **[選ばれなかった歴史](https://shijitsu-no-tonari.vercel.app)** — 歴史の「もしも」を史実と時代背景に基づいて考察する読み物。1記事につき1つの分岐点だけを変え、その先に起こりえた展開を根拠とともにたどる。
 
 ### モバイル（iOS / Android）
 
